@@ -1,0 +1,13 @@
+.center{
+    text-align: center;
+}
+
+.qa-box {
+    
+  width: 60%;
+  padding: 15px;
+  margin: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
