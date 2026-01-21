@@ -63,7 +63,7 @@ function App() {
     },
     {
       question:"q342.",
-      answer:"234git"
+      answer:"234gitgi"
 
     }
     
