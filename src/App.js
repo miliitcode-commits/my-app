@@ -60,7 +60,13 @@ function App() {
     {
       question:"Create a promise that resolves with Success after 1 second.",
       answer:"Success"
+    },
+    {
+      question:"q342.",
+      answer:"234git"
+
     }
+    
 
   ];
 
